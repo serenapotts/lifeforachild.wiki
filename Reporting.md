@@ -6,8 +6,7 @@ This document will outline the design for the reporting component.
 ## Configure Report Screen
 The following screenshot is a suggested layout for selecting and configuring reports.
 
-
-
+![Configure Report](https://github.com/linhpham/lifeforachild/blob/master/wiki-images/reporting/configureReport.png)
 
 The `Saved Reports` dropdown contains a list of all saved reports. If a saved report is selected the fields on the screen will be updated as they were configured for the original report.
 
@@ -28,7 +27,7 @@ The display options would display options based on the report type for the field
 
 ## Display Report Screen
 
-
+![The Report](https://github.com/linhpham/lifeforachild/blob/master/wiki-images/reporting/theReport.png)
 
 This screen would show the results for the report. It would allow the report configuration to be saved and the results exported to excel.
 
