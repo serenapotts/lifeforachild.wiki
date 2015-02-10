@@ -32,4 +32,4 @@ Steps:
 
 As you can see, the steps above is quite manual and error prone. We should create both staging and production artefacts as part of the build.
 We might be able to store build artefact in Dropbox. At deployment time, we can have deployment script that will download certain artifacts
-and place into the right place. All secrets / keys should not be in the build artefacts and should be in Home directory on the server.
+and place into the right place. All secrets / keys should not be in the build artefacts and should be in Home directory on the server (as per current).
