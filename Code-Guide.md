@@ -32,7 +32,7 @@ This package contains the SimpleStringCipher class which is responsible for read
 ##org.lifeforachild.tool.csvtosql
 
 This package contains a developer utility that was used to convert LMS (?) values for Body Mass Index (BMI) and other Standard Deviation (SD) values provided initially to SQL to import into the database. It is not longer used.
-org.lifeforachild.util
+##org.lifeforachild.util
 
 Utility classes, some of which are developer classes and not used by the application. Classes of note include:
 
@@ -41,7 +41,7 @@ DatabaseMessageSource – this ties the message values into the database to a me
 SecurityUtil – This is a helper class to access the user and permission information read in by the CustomUserDetailsService when security related checks need to be made.
 
 Other util classes are fairly self explanatory.
-org.lifeforachild.web
+##org.lifeforachild.web
 
 This package contains mainly the controllers which map to URL’s in the application. 
 
@@ -61,78 +61,78 @@ POST - create
 PUT - update
 GET - retrieve
 DELETE - deletion
-org.lifeforachild.web.ajax
+##org.lifeforachild.web.ajax
 
 This package contains classes that use ajax to make asynchronous calls from the application They do things like calculations for BMI and SD values based on the entered values on the screen.
-org.lifeforachild.web.query
+##org.lifeforachild.web.query
 
 This package contains helper classes to perform database queries using Hibernate criteria. The BaseQuery class is extended by all other classes and controls what data is returned so that only data from the diabetes centre and country the user is in can be viewed. i.e. they only see children in their centre or if they have admin privileges then only the users in their centre.
-org.lifeforachild.web.report
+##org.lifeforachild.web.report
 
 This package allows the generation of reports using Dynamic Jasper. ReportGenerator is the main class which does the report generation. The other classes defined the individual fields mappings to be exported in each report and extend ReportGenerator. ReportExporter generates the pdf report result.
-org.lifeforachild.report.enums
+##org.lifeforachild.report.enums
 
 Defines enums used for reports.
-org.lifeforachild.web.service
+##org.lifeforachild.web.service
 
 Contains the CustomUserDetailsService class which must be implemented to use Spring Security. It loads the user information and their permissions to control what they have access to in the application.
-org.lifeforachild.web.validation
+##org.lifeforachild.web.validation
 
 Contains validation classes for some of the domain objects, where more complicated validation needs to be done.
-Resources
+#Resources
 
 The following directories are used for the following:
-csv
+##csv
 
 Contains the initial LMS data that was imported into the database. This can be ignored.
-META-INF
+##META-INF
 
-persistance.xml - defines the hibernate connection to the database
-spring/applicationContext-security.xml - defines security configuration for the application
-spring/applicationContext.xml - the main spring configuration file
-database.properties - defines the database connection host, username and password
-log4j.properties - defines logging properties for the application
-sql
+* persistance.xml - defines the hibernate connection to the database
+* spring/applicationContext-security.xml - defines security configuration for the application
+* spring/applicationContext.xml - the main spring configuration file
+* database.properties - defines the database connection host, username and password
+* log4j.properties - defines logging properties for the application
+##sql
 
 Contains SQL database scripts to initialise the database. If database changes need to be made, a new script in sequence should be added to the updates directory. It should also be added to the initAll.sql script (though think is no longer used) and setupDB.bat.
-Webapp
+#Webapp
 
 The web directory contains the frontend application.
-images
+##images
 
 Images served by the application
-js
+##js
 
 Javascript files used by the jspx pages.
-selenium
+##selenium
 
 Selenium acceptance test suite. This should be run and all tests must pass to have confidence nothing has broken in the application. There can be timing issues with some of the tests that dynamically need to load data. i.e. if you select a country the diabetes centre dropdown will then load the centres for the country. Sometimes this happens slower than the field value been set and can report a false error.
-styles
+##styles
 
 CSS used by the application. This should not need to be altered generally.
-WEB-INF
-classes - css class definitions
-config - web mvc config. Should not need to be altered.
-i18n - legacy message properties. These are all in the database and should be deleted.
-layouts - Common HTML layouts used by all the jspx pages
-spring - more web mvc config. Should not need to be altered.
-tags - Define JSP tags. These were autogenerated by Roo and should not need to be altered.
-views - Contains jspx pages, which is the bulk of the web pages that are displayed to the user. You will see the controllers return a string i.e. ChildController returns return “child/create”. This maps to the child/create.jspx page in this directory.
-web.xml - main web application definition file
-Other Files
+##WEB-INF
+* classes - css class definitions
+* config - web mvc config. Should not need to be altered.
+* i18n - legacy message properties. These are all in the database and should be deleted.
+* layouts - Common HTML layouts used by all the jspx pages
+* spring - more web mvc config. Should not need to be altered.
+* tags - Define JSP tags. These were autogenerated by Roo and should not need to be altered.
+* views - Contains jspx pages, which is the bulk of the web pages that are displayed to the user. You will see the controllers return a string i.e. ChildController returns return “child/create”. This maps to the child/create.jspx page in this directory.
+* web.xml - main web application definition file
+#Other Files
 
 pom.xml – contains all the maven library dependencies used by the project.
 
 /<user.dir>/lifeforachild/settings.txt – This is the encryption key used for private Child data encrypted in the database. For development this file should just contain a 16 character random string. Make sure there are no spaces at the end of the string.
-Tests
+#Tests
 
 src.test.java.org.lifeforachild.domain – These are intergration tests for the domain classes. They have not been run in a long time and may fail.
 
 Selenium Tests – this has the best coverage of functionality in the system, and all must pass before you commit code.
-Installer
+#Installer
 
 Due to the fact some counties in the third world may not have a good internet connection, a standalone installer was built using <>. It can only be compiled on windows as far as I am aware. And is made to run on Windows XP and Windows 7.
-Logging
+#Logging
 
 System.out.println should NOT be used. Use the logger and pass the class name in.
  i.e. private static final Log LOG = LogFactory.getLog(ChildController.class);
