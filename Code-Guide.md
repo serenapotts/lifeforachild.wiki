@@ -10,7 +10,8 @@ Spring Roo uses the MVC pattern. The Model is formed by the domain classes in or
 Internationalisation 
 
 Four languages are supported in the application: English, Spanish, French and Russian. Any visible text should be added via SQL to the messages table in English. It can then be edited within the application by LFAC Staff and translations added. A number of users of the application across the world have access to this to complete the translations for us.
-Database Schema
+
+#Database Schema
  
 See the database schema diagram below for table relationships (download to see clearer). 
 
