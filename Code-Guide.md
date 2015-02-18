@@ -2,7 +2,7 @@
 
 The following diagram shows how the AspectJ files relate to each other as used in the project. Starting with the Person.java class there are a number of .aj classes (Person_Roo_ToString.aj, Person_Roo_JavaBean.aj etc) that are combined by the AspectJ compiler into the final Person.class file. It is worth mentioning that every method in the .aj files starts with the java class name. i.e. the toString() method for Person.java would be public String Person.toString() { return name; }
 
-![](https://github.com/serenakeating/lifeforachild/blob/master/wiki-images/code/activegeneration.png)
+![](https://github.com/serenapotts/lifeforachild/blob/master/wiki-images/code/activegeneration.png)
 
 #Model View Controller (MVC) Pattern
 
@@ -14,7 +14,7 @@ Database Schema
  
 See the database schema diagram for table relationships. Each tables’ purpose is described below.
 
-![](https://github.com/serenakeating/lifeforachild/blob/master/wiki-images/code/DatabaseModel.png)
+![](https://github.com/serenapotts/lifeforachild/blob/master/wiki-images/code/DatabaseModel.png)
 
 
 
