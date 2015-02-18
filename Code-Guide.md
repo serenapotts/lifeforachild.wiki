@@ -18,11 +18,11 @@ See the database schema diagram below for table relationships (download to see c
 
 Each tables’ purpose is described below.
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      | 
+| Table         | Description           | 
+| ------------- |:-------------:| 
+| child      | Holds information about a individual child who visits the diabetes centre. | 
+| clinical_record      | Holds information for a child about a particular visit to the diabetes centre. Each child can have many of these over their lifetime.      |  
+| diabetes_centre | Represents a particular diabetes centre.      | 
 
 #Package Summary
 ##org.lifeforachild.domain
