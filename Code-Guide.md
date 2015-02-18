@@ -12,9 +12,17 @@ Internationalisation
 Four languages are supported in the application: English, Spanish, French and Russian. Any visible text should be added via SQL to the messages table in English. It can then be edited within the application by LFAC Staff and translations added. A number of users of the application across the world have access to this to complete the translations for us.
 Database Schema
  
-See the database schema diagram for table relationships. Each tables’ purpose is described below.
+See the database schema diagram below for table relationships (download to see clearer). 
 
 [[https://github.com/serenapotts/lifeforachild/blob/master/wiki-images/code/DatabaseModel.png]]
+
+Each tables’ purpose is described below.
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      | 
 
 #Package Summary
 ##org.lifeforachild.domain
