@@ -2,9 +2,9 @@
 
 The following diagram shows how the AspectJ files relate to each other as used in the project. Starting with the Person.java class there are a number of .aj classes (Person_Roo_ToString.aj, Person_Roo_JavaBean.aj etc) that are combined by the AspectJ compiler into the final Person.class file. It is worth mentioning that every method in the .aj files starts with the java class name. i.e. the toString() method for Person.java would be public String Person.toString() { return name; }
 
-![](https://github.com/serenakeating/lifeforachild/blob/master/wiki-images/code/activegeneration.jpeg)
+![](https://github.com/serenakeating/lifeforachild/blob/master/wiki-images/code/activegeneration.png)
 
-Model View Controller (MVC) Pattern
+#Model View Controller (MVC) Pattern
 
 Spring Roo uses the MVC pattern. The Model is formed by the domain classes in org.lifeforachild.domain package, the view by the jspx files in webapp/WEB-INF and the controllers in org.lifeforachild.web.
 Internationalisation 
@@ -14,20 +14,22 @@ Database Schema
  
 See the database schema diagram for table relationships. Each tables’ purpose is described below.
 
+![](https://github.com/serenakeating/lifeforachild/blob/master/wiki-images/code/DatabaseModel.png)
 
 
 
-Package Summary
-org.lifeforachild.domain
+
+#Package Summary
+##org.lifeforachild.domain
 
 This package contains the ORM (object relational model) classes for each of the domain objects used by the application. They have hibernate annotations and usually map one to one to database tables.
-org.lifeforachild.enums
+##org.lifeforachild.enums
 
 This package contains enumeration classes used mainly by the domain classes. You will see each value in the enum has a code in brackets. This is because the whole application is Internationalised. Any new values need to be translated and put in the messages database table. i.e. LESS_THAN_50_KMS("DistanceType.lessThan50")
-org.lifeforachild.security
+##org.lifeforachild.security
 
 This package contains the SimpleStringCipher class which is responsible for reading the encryption key. It will encrypt and decrypt values as needed.
-org.lifeforachild.tool.csvtosql
+##org.lifeforachild.tool.csvtosql
 
 This package contains a developer utility that was used to convert LMS (?) values for Body Mass Index (BMI) and other Standard Deviation (SD) values provided initially to SQL to import into the database. It is not longer used.
 org.lifeforachild.util
