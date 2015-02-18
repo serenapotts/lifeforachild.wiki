@@ -18,11 +18,26 @@ See the database schema diagram below for table relationships (download to see c
 
 Each tables’ purpose is described below.
 
-| Table         | Description           | 
-| ------------- |:-------------:| 
-| child      | Holds information about a individual child who visits the diabetes centre. | 
+| Table           | Description           | 
+| --------------- |-----------------------| 
+| child           | Holds information about a individual child who visits the diabetes centre. | 
 | clinical_record      | Holds information for a child about a particular visit to the diabetes centre. Each child can have many of these over their lifetime.      |  
 | diabetes_centre | Represents a particular diabetes centre.      | 
+| country         | Represents an individual country. |
+| user            | Represents a user of the system. May be a doctor, nurse, researcher, administrator etc. |
+| user_group      | Defines the different groups users can be assigned to. Each user is in one group and each group has a different permission set. |
+| user_group_permissions | Maps the permissions allowed by each user group. |
+| permissions     | Defines the different permissions available in the system. i.e. creating a child, editing a child, creating a country etc. |
+| report          | Defines a report which can generate a subset of information about children and their visits. |
+| report_properties      | I think this may be a legacy table that is not used. |
+| report_childfields     | Maps the child related fields that have been chosen to be displayed in each report. | 
+| report_clinicalrecordfields | Maps the clinical record related fields that have been chosen to be displayed in each report. |
+| message         | Contains each piece of text displayable in the application and the language translations in french, spanish and russian.  |
+| lms             | Contains the LMS values used for BMI and SD calculations. |
+| user_versions   | Maintains each version of a user in the user table for audit-ability purposes. The user table only has the latest version. |
+| child_versions  | Maintains each version of a child in the child table for audit-ability purposes. The child table only has the latest version. |
+| clinical_record_versions | Maintains each version of a clinical record in the clinical record table for audit-ability purposes. The clinical record table only has the latest version. |
+
 
 #Package Summary
 ##org.lifeforachild.domain
