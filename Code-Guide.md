@@ -14,7 +14,7 @@ Database Schema
  
 See the database schema diagram for table relationships. Each tables’ purpose is described below.
 
-![](https://github.com/serenapotts/lifeforachild/blob/master/wiki-images/code/DatabaseModel.png)
+[[https://github.com/serenapotts/lifeforachild/blob/master/wiki-images/code/DatabaseModel.png] | height = 500px ]
 
 
 
