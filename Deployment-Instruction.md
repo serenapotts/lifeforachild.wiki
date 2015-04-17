@@ -2,8 +2,8 @@
 
 Checking out code, make sure it builds correctly, all tests should pass. Create a release branch:
     
-    git co -b release-001
-    git push origin release-001
+    git co -b release-20150415
+    git push origin release-20150415
 
 # Build a Staging artefact
 To build, please do the following:
