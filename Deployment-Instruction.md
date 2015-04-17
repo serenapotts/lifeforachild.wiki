@@ -19,7 +19,7 @@ It is recommended to take the war in staging, modify configuration and deploy to
 Steps:
 
 * Copy the staging war to a `~/installs/release-yyyymmdd`
-* Go to that directory: cd `~/installs/release-yyyymmdd`
+* Go to that directory: `cd ~/installs/release-yyyymmdd`
 * Create a temp directory: `mkdir temp-war`
 * Go to that directory: `cd temp-war`
 * Expand the war: `jar xvf ../lifeforachild-staging.war`
